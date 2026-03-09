@@ -10,5 +10,18 @@
     "id": "1773020790439",
     "createdAt": "2026-03-09T01:46:30.439Z",
     "updatedAt": "2026-03-09T01:46:30.440Z"
+  },
+  {
+    "title": "useThis.ts",
+    "notes": "",
+    "tags": [
+      "typescript",
+      "ts"
+    ],
+    "language": "tsx",
+    "code": "const useThis(name: string) {\n  reutn {}\n}",
+    "id": "1773021712733",
+    "createdAt": "2026-03-09T02:01:52.733Z",
+    "updatedAt": "2026-03-09T02:01:52.733Z"
   }
 ]
